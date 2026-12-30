@@ -1,0 +1,133 @@
+{
+  "vendor": "Espressif",
+  "domains": [
+    "espressif.com"
+  ],
+  "portal": "https://documentation.espressif.com/en/home",
+  "chips": [
+    {
+      "family": "ESP32",
+      "category": "iot",
+      "core": "Xtensa LX6",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32",
+        "datasheet": "https://documentation.espressif.com/esp32_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32_technical_reference_manual_en.pdf",
+        "schematic": "https://dl.espressif.com/dl/schematics/esp32_devkitc_v4_sch.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32/index.html"
+      }
+    },
+    {
+      "family": "ESP32-S2",
+      "category": "iot",
+      "core": "Xtensa LX7",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-s2",
+        "datasheet": "https://documentation.espressif.com/esp32-s2_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-s2_technical_reference_manual_en.pdf",
+        "schematic": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s2/schematic-checklist.html",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32s2/index.html"
+      }
+    },
+    {
+      "family": "ESP32-S3",
+      "category": "iot",
+      "core": "Xtensa LX7",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-s3",
+        "datasheet": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-s3_technical_reference_manual_en.pdf",
+        "schematic": "https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20221130.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32s3/index.html"
+      }
+    },
+    {
+      "family": "ESP32-C2",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-c2",
+        "datasheet": "https://documentation.espressif.com/esp8684_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp8684_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c2/schematic-checklist.html",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c2/index.html"
+      }
+    },
+    {
+      "family": "ESP32-C3",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-c3",
+        "datasheet": "https://documentation.espressif.com/esp32-c3_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-c3_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://dl.espressif.com/dl/schematics/SCH_ESP32-C3-DEVKITM-1_V1_20200915A.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c3/index.html"
+      }
+    },
+    {
+      "family": "ESP32-C5",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-c5",
+        "datasheet": "https://documentation.espressif.com/esp32-c5_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-c5_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://dl.espressif.com/dl/schematics/SCH_ESP32-C5-DevkitC-1_V1.2_20250211.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c5/index.html"
+      }
+    },
+    {
+      "family": "ESP32-C6",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-c6",
+        "datasheet": "https://documentation.espressif.com/esp32-c6_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-c6_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://dl.espressif.com/dl/schematics/esp32-c6-devkitc-1-schematics_v1.4.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c6/index.html"
+      }
+    },
+    {
+      "family": "ESP32-H2",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-h2",
+        "datasheet": "https://documentation.espressif.com/esp32-h2_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-h2_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://dl.espressif.com/dl/schematics/esp32-h2-devkitm-1_v1.3_schematics.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32h2/index.html"
+      }
+    },
+    {
+      "family": "ESP32-P4",
+      "category": "iot",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp32-p4",
+        "datasheet": "https://documentation.espressif.com/esp32-p4_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp32-p4_technical_reference_manual_en.pdf",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html",
+        "schematic": "https://dl.espressif.com/dl/schematics/esp32-p4-function-ev-board-schematics_v1.52.pdf",
+        "errata": "https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32p4/index.html"
+      }
+    },
+    {
+      "family": "ESP8266",
+      "category": "iot",
+      "core": "Xtensa L106",
+      "links": {
+        "product": "https://www.espressif.com/en/products/socs/esp8266",
+        "datasheet": "https://documentation.espressif.com/0a-esp8266ex_datasheet_en.pdf",
+        "manual": "https://documentation.espressif.com/esp8266-technical_reference_en.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "vendor": "Analog Devices",
+  "domains": [
+    "analog.com"
+  ],
+  "portal": "https://www.analog.com/en/index.html",
+  "chips": [
+    {
+      "family": "MAX32666",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.analog.com/en/products/max32666.html",
+        "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/max32665-max32666.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "errata": "https://www.analog.com/media/en/technical-documentation/data-sheets/max32665-66-a3-errata.pdf"
+      }
+    }
+  ]
+}

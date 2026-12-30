@@ -1,0 +1,75 @@
+{
+  "architectures": [
+    {
+      "name": "Armv6-M",
+      "covers": "Cortex-M0, M0+, M1",
+      "url": "https://support.arm.com/documentation/ddi0419/latest/"
+    },
+    {
+      "name": "Armv7-M",
+      "covers": "Cortex-M3, M4, M7",
+      "url": "https://support.arm.com/documentation/ddi0403/latest/"
+    },
+    {
+      "name": "Armv8-M",
+      "covers": "Cortex-M23, M33 and later",
+      "url": "https://support.arm.com/documentation/ddi0553/latest/"
+    },
+    {
+      "name": "RISC-V ISA",
+      "covers": "All RISC-V cores",
+      "url": "https://docs.riscv.org/reference/isa/index.html"
+    },
+    {
+      "name": "Intel 64 and IA-32",
+      "covers": "x86 processors",
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "AMD (Xilinx)",
+      "url": "https://docs.amd.com/"
+    },
+    {
+      "name": "Broadcom",
+      "url": "https://www.broadcom.com/support/download-search"
+    },
+    {
+      "name": "GigaDevice",
+      "url": "https://www.gigadevice.com/"
+    },
+    {
+      "name": "Lattice Semiconductor",
+      "url": "https://www.latticesemi.com/en/Support"
+    },
+    {
+      "name": "Nexperia",
+      "url": "https://www.nexperia.com/"
+    },
+    {
+      "name": "Nuvoton",
+      "url": "https://www.nuvoton.com/products/microcontrollers/"
+    },
+    {
+      "name": "NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/embedded/downloads"
+    },
+    {
+      "name": "onsemi",
+      "url": "https://www.onsemi.com/design/technical-documentation"
+    },
+    {
+      "name": "Qualcomm",
+      "url": "https://www.qualcomm.com/developer"
+    },
+    {
+      "name": "Rockchip",
+      "url": "https://www.rock-chips.com/a/en/products/index.html"
+    },
+    {
+      "name": "Synaptics",
+      "url": "https://www.synaptics.com/"
+    }
+  ]
+}

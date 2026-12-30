@@ -1,0 +1,111 @@
+{
+  "vendor": "Microchip",
+  "domains": [
+    "microchip.com",
+    "docs.arduino.cc"
+  ],
+  "portal": "https://onlinedocs.microchip.com/",
+  "chips": [
+    {
+      "family": "ATECC608B",
+      "category": "secure",
+      "core": "Secure element",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/atecc608b",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/SCBU/ProductDocuments/DataSheets/ATECC608B-CryptoAuthentication-Device-Summary-Data-Sheet-DS40002239B.pdf"
+      }
+    },
+    {
+      "family": "RN4870",
+      "category": "iot",
+      "core": "Bluetooth LE module",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/rn4870",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/WSG/ProductDocuments/DataSheets/RN4870-71-Bluetooth-Low-Energy-Module-DS50002489.pdf"
+      }
+    },
+    {
+      "family": "SAM D21",
+      "category": "mcu",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/atsamd21g18",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/SAM-D21-DA1-Family-Data-Sheet-DS40001882.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "errata": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/Errata/SAM-D21DA1-Family-Silicon-Errata-and-Data-Sheet-Clarification-DS80000760.pdf"
+      }
+    },
+    {
+      "family": "ATmega328P",
+      "category": "classic",
+      "core": "AVR",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/atmega328p",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061B.pdf",
+        "schematic": "https://docs.arduino.cc/resources/schematics/A000066-schematics.pdf",
+        "errata": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/ATmega48APA88APA168APA328P-SiliConErrataClarif-DS80000855.pdf"
+      }
+    },
+    {
+      "family": "ATmega2560",
+      "category": "classic",
+      "core": "AVR",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/atmega2560",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/ATmega640-1280-1281-2560-2561-Datasheet-DS40002211A.pdf",
+        "schematic": "https://docs.arduino.cc/resources/schematics/A000067-schematics.pdf",
+        "errata": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/ATmega640-1280-1281-2560-2561-SilConErrataClarif-DS80001074.pdf"
+      }
+    },
+    {
+      "family": "ATmega32U4",
+      "category": "classic",
+      "core": "AVR",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/atmega32u4",
+        "datasheet": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
+        "schematic": "https://docs.arduino.cc/resources/schematics/A000057-schematics.pdf"
+      }
+    },
+    {
+      "family": "ATtiny85",
+      "category": "classic",
+      "core": "AVR",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/attiny85",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf"
+      }
+    },
+    {
+      "family": "ATtiny1614",
+      "category": "classic",
+      "core": "AVR",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/attiny1614",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny1614-16-17-DataSheet-DS40002204A.pdf",
+        "errata": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/ATtiny1614-16-17-SilConErrataClarif-DS80000886C.pdf"
+      }
+    },
+    {
+      "family": "PIC16F877A",
+      "category": "classic",
+      "core": "PIC",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/pic16f877a",
+        "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/39582C.pdf",
+        "errata": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/Errata/80133f.pdf"
+      }
+    },
+    {
+      "family": "AT89S52",
+      "category": "classic",
+      "core": "8051",
+      "links": {
+        "product": "https://www.microchip.com/en-us/product/at89s52",
+        "datasheet": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc1919.pdf",
+        "manual": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc4316.pdf",
+        "architecture": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0509.pdf"
+      }
+    }
+  ]
+}

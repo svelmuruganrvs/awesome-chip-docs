@@ -1,0 +1,165 @@
+{
+  "vendor": "STMicroelectronics",
+  "domains": [
+    "st.com"
+  ],
+  "portal": "https://www.st.com/en/microcontrollers-microprocessors/documentation.html",
+  "chips": [
+    {
+      "family": "STM32WB",
+      "category": "iot",
+      "core": "Cortex-M4 + M0+",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32wb55cc.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0434-multiprotocol-wireless-32bit-mcu-armbased-cortexm4-with-fpu-bluetooth-lowenergy-and-802154-radio-solution-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1355-wb55rg-d01_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0394-stm32wb55xxstm32wb35cx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32WBA",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32wba-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32wba52cg.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0493-multiprotocol-wireless-bluetooth-le-and-ieee802154-stm32wba5xxx-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1801-nousb-d03-schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0592-stm32wba5xxx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32WL",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32wl-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32wle5jc.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0461-stm32wlex-advanced-armbased-32bit-mcus-with-subghz-radio-solution-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1389-wl55jc-highband-e02_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0506-stm32wle5xx-stm32wle4xx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32U5",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32u5-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32u575ag.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0456-stm32u5-series-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1549-u575ziq-c05-schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0499-stm32u575xx-and-stm32u585xx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32L4",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32l4-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32l476rg.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0351-stm32l47xxx-stm32l48xxx-stm32l49xxx-and-stm32l4axxx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1136-default-c04_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0250-stm32l471xx475xx476xx486xx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32F1",
+      "category": "mcu",
+      "core": "Cortex-M3",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32f1-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1136-default-c04_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es096-stm32f101x8b-stm32f102x8b-and-stm32f103x8b-mediumdensity-device-limitations-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32F4",
+      "category": "mcu",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32f4-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32f407vg.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0090-stm32f405415-stm32f407417-stm32f427437-and-stm32f429439-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb997-f407vgt6-g01-schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0182-stm32f405407xx-and-stm32f415417xx-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32H7",
+      "category": "mcu",
+      "core": "Cortex-M7",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32h7-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32h743vi.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0433-stm32h742-stm32h743753-and-stm32h750-value-line-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1364-h743zi-e01_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0392-stm32h742xig-stm32h743xig-stm32h750xb-stm32h753xi-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32G0",
+      "category": "mcu",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32g0-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32g071rb.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0444-stm32g0x1-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1360-g071rb-c02_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0418-stm32g071x8xb-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STM32C0",
+      "category": "mcu",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.st.com/en/microcontrollers-microprocessors/stm32c0-series.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stm32c031c6.pdf",
+        "manual": "https://www.st.com/resource/en/reference_manual/rm0490-stm32c0-series-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "schematic": "https://www.st.com/resource/en/schematic_pack/mb1717-c031c6-b02_schematic.pdf",
+        "errata": "https://www.st.com/resource/en/errata_sheet/es0568-stm32c031x4x6-device-errata-stmicroelectronics.pdf"
+      }
+    },
+    {
+      "family": "STSAFE-A110",
+      "category": "secure",
+      "core": "Secure element",
+      "links": {
+        "product": "https://www.st.com/en/secure-mcus/stsafe-a110.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/stsafe-a110.pdf"
+      }
+    },
+    {
+      "family": "STSAFE-A120",
+      "category": "secure",
+      "core": "Secure element",
+      "links": {
+        "product": "https://www.st.com/en/secure-mcus/stsafe-a120.html"
+      }
+    },
+    {
+      "family": "L298",
+      "category": "logic",
+      "core": "Dual H-bridge motor driver",
+      "links": {
+        "product": "https://www.st.com/en/motor-drivers/l298.html",
+        "datasheet": "https://www.st.com/resource/en/datasheet/l298.pdf"
+      }
+    }
+  ]
+}

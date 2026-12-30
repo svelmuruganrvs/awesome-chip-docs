@@ -1,0 +1,237 @@
+{
+  "vendor": "Texas Instruments",
+  "domains": [
+    "ti.com"
+  ],
+  "portal": "https://www.ti.com/technical-documents/techdoc",
+  "chips": [
+    {
+      "family": "CC2652R",
+      "category": "iot",
+      "core": "Cortex-M4F",
+      "links": {
+        "product": "https://www.ti.com/product/CC2652R",
+        "datasheet": "https://www.ti.com/lit/gpn/CC2652R",
+        "manual": "https://www.ti.com/lit/pdf/SWCU185",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "errata": "https://www.ti.com/lit/pdf/SWRZ080"
+      }
+    },
+    {
+      "family": "CC1352R",
+      "category": "iot",
+      "core": "Cortex-M4F",
+      "links": {
+        "product": "https://www.ti.com/product/CC1352R",
+        "datasheet": "https://www.ti.com/lit/gpn/CC1352R",
+        "manual": "https://www.ti.com/lit/pdf/SWCU185",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "errata": "https://www.ti.com/lit/pdf/SWRZ077"
+      }
+    },
+    {
+      "family": "CC2340R5",
+      "category": "iot",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.ti.com/product/CC2340R5",
+        "datasheet": "https://www.ti.com/lit/gpn/CC2340R5",
+        "manual": "https://www.ti.com/lit/pdf/SWCU193",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "errata": "https://www.ti.com/lit/pdf/SWRZ134"
+      }
+    },
+    {
+      "family": "CC2640R2F",
+      "category": "iot",
+      "core": "Cortex-M3",
+      "links": {
+        "product": "https://www.ti.com/product/CC2640R2F",
+        "datasheet": "https://www.ti.com/lit/gpn/CC2640R2F",
+        "manual": "https://www.ti.com/lit/pdf/SWCU117",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "errata": "https://www.ti.com/lit/pdf/SWRZ085"
+      }
+    },
+    {
+      "family": "CC3235S",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.ti.com/product/CC3235S",
+        "datasheet": "https://www.ti.com/lit/gpn/CC3235S",
+        "manual": "https://www.ti.com/lit/pdf/SWRU543",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/"
+      }
+    },
+    {
+      "family": "MSPM0G3507",
+      "category": "mcu",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.ti.com/product/MSPM0G3507",
+        "datasheet": "https://www.ti.com/lit/gpn/MSPM0G3507",
+        "manual": "https://www.ti.com/lit/pdf/SLAU846",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "errata": "https://www.ti.com/lit/pdf/SLAZ742"
+      }
+    },
+    {
+      "family": "MSP430G2553",
+      "category": "mcu",
+      "core": "MSP430",
+      "links": {
+        "product": "https://www.ti.com/product/MSP430G2553",
+        "datasheet": "https://www.ti.com/lit/gpn/MSP430G2553",
+        "manual": "https://www.ti.com/lit/pdf/SLAU144",
+        "errata": "https://www.ti.com/lit/pdf/SLAZ440"
+      }
+    },
+    {
+      "family": "AM3358",
+      "category": "mcu",
+      "core": "Cortex-A8",
+      "links": {
+        "product": "https://www.ti.com/product/AM3358",
+        "datasheet": "https://www.ti.com/lit/gpn/AM3358",
+        "manual": "https://www.ti.com/lit/pdf/SPRUH73",
+        "errata": "https://www.ti.com/lit/pdf/SPRZ360"
+      }
+    },
+    {
+      "family": "NE555",
+      "category": "logic",
+      "core": "Timer",
+      "links": {
+        "product": "https://www.ti.com/product/NE555",
+        "datasheet": "https://www.ti.com/lit/gpn/NE555"
+      }
+    },
+    {
+      "family": "LM358",
+      "category": "logic",
+      "core": "Dual op-amp",
+      "links": {
+        "product": "https://www.ti.com/product/LM358",
+        "datasheet": "https://www.ti.com/lit/gpn/LM358"
+      }
+    },
+    {
+      "family": "LM741",
+      "category": "logic",
+      "core": "Op-amp",
+      "links": {
+        "product": "https://www.ti.com/product/LM741",
+        "datasheet": "https://www.ti.com/lit/gpn/LM741"
+      }
+    },
+    {
+      "family": "LM317",
+      "category": "logic",
+      "core": "Adjustable voltage regulator",
+      "links": {
+        "product": "https://www.ti.com/product/LM317",
+        "datasheet": "https://www.ti.com/lit/gpn/LM317"
+      }
+    },
+    {
+      "family": "SN74HC00",
+      "category": "logic",
+      "core": "Quad NAND gate",
+      "links": {
+        "product": "https://www.ti.com/product/SN74HC00",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74HC00"
+      }
+    },
+    {
+      "family": "SN74LS00",
+      "category": "logic",
+      "core": "Quad NAND gate (LS TTL)",
+      "links": {
+        "product": "https://www.ti.com/product/SN74LS00",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74LS00"
+      }
+    },
+    {
+      "family": "SN74LS47",
+      "category": "logic",
+      "core": "BCD to 7-segment decoder",
+      "links": {
+        "product": "https://www.ti.com/product/SN74LS47",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74LS47"
+      }
+    },
+    {
+      "family": "SN74HC138",
+      "category": "logic",
+      "core": "3-to-8 decoder",
+      "links": {
+        "product": "https://www.ti.com/product/SN74HC138",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74HC138"
+      }
+    },
+    {
+      "family": "SN74HC245",
+      "category": "logic",
+      "core": "Octal bus transceiver",
+      "links": {
+        "product": "https://www.ti.com/product/SN74HC245",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74HC245"
+      }
+    },
+    {
+      "family": "SN74HC573A",
+      "category": "logic",
+      "core": "Octal latch",
+      "links": {
+        "product": "https://www.ti.com/product/SN74HC573A",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74HC573A"
+      }
+    },
+    {
+      "family": "SN74HC595",
+      "category": "logic",
+      "core": "8-bit shift register",
+      "links": {
+        "product": "https://www.ti.com/product/SN74HC595",
+        "datasheet": "https://www.ti.com/lit/gpn/SN74HC595"
+      }
+    },
+    {
+      "family": "CD4011B",
+      "category": "logic",
+      "core": "Quad NAND gate (CMOS)",
+      "links": {
+        "product": "https://www.ti.com/product/CD4011B",
+        "datasheet": "https://www.ti.com/lit/gpn/CD4011B"
+      }
+    },
+    {
+      "family": "CD4017B",
+      "category": "logic",
+      "core": "Decade counter",
+      "links": {
+        "product": "https://www.ti.com/product/CD4017B",
+        "datasheet": "https://www.ti.com/lit/gpn/CD4017B"
+      }
+    },
+    {
+      "family": "L293D",
+      "category": "logic",
+      "core": "Quad half-H motor driver",
+      "links": {
+        "product": "https://www.ti.com/product/L293D",
+        "datasheet": "https://www.ti.com/lit/gpn/L293D"
+      }
+    },
+    {
+      "family": "ULN2003A",
+      "category": "logic",
+      "core": "Darlington transistor array",
+      "links": {
+        "product": "https://www.ti.com/product/ULN2003A",
+        "datasheet": "https://www.ti.com/lit/gpn/ULN2003A"
+      }
+    }
+  ]
+}

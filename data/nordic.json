@@ -1,0 +1,81 @@
+{
+  "vendor": "Nordic Semiconductor",
+  "domains": [
+    "nordicsemi.com"
+  ],
+  "portal": "https://docs.nordicsemi.com/",
+  "chips": [
+    {
+      "family": "nRF52832",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.nordicsemi.com/Products/nRF52832",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52832/resources/product-specification",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52832/resources/nrf52832-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52832/resources/errata"
+      }
+    },
+    {
+      "family": "nRF52840",
+      "category": "iot",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.nordicsemi.com/Products/nRF52840",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52840/resources/product-specification",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52840/resources/nrf52840-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf52-series/nrf52840/resources/errata"
+      }
+    },
+    {
+      "family": "nRF5340",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://www.nordicsemi.com/Products/nRF5340",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf53-series/nrf5340/resources/product-specification",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf53-series/nrf5340/resources/nrf5340-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf53-series/nrf5340/resources/errata"
+      }
+    },
+    {
+      "family": "nRF54L15",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://www.nordicsemi.com/Products/nRF54L15",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf54l-series/nrf54l15/resources/datasheet",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf54l-series/nrf54l15/resources/nrf54l15-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf54l-series/nrf54l15/resources/errata"
+      }
+    },
+    {
+      "family": "nRF9151",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9151",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9151/resources/product-specification",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9151/resources/nrf9151-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9151/resources/errata"
+      }
+    },
+    {
+      "family": "nRF9160",
+      "category": "iot",
+      "core": "Cortex-M33",
+      "links": {
+        "product": "https://www.nordicsemi.com/Products/nRF9160",
+        "datasheet": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9160/resources/product-specification",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9160/resources/nrf9160-dk-hardware",
+        "errata": "https://docs.nordicsemi.com/r/bundle/additionalresources/page/additionalresources/nrf91-series/nrf9160/resources/errata"
+      }
+    }
+  ]
+}

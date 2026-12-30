@@ -1,0 +1,47 @@
+{
+  "vendor": "Renesas",
+  "domains": [
+    "renesas.com"
+  ],
+  "portal": "https://www.renesas.com/en/support/document-search",
+  "chips": [
+    {
+      "family": "RA4M1",
+      "category": "mcu",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.renesas.com/en/products/ra4m1",
+        "datasheet": "https://www.renesas.com/en/document/dst/ra4m1-group-datasheet",
+        "manual": "https://www.renesas.com/en/document/mah/renesas-ra4m1-group-users-manual-hardware",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/"
+      }
+    },
+    {
+      "family": "80C86",
+      "category": "classic",
+      "core": "8086 (CMOS version)",
+      "links": {
+        "product": "https://www.renesas.com/en/products/80c86",
+        "datasheet": "https://www.renesas.com/en/document/dst/80c86-datasheet"
+      }
+    },
+    {
+      "family": "80C88",
+      "category": "classic",
+      "core": "8088 (CMOS version)",
+      "links": {
+        "product": "https://www.renesas.com/en/products/80c88",
+        "datasheet": "https://www.renesas.com/en/document/dst/80c88-datasheet"
+      }
+    },
+    {
+      "family": "82C55A",
+      "category": "classic",
+      "core": "Parallel I/O interface",
+      "links": {
+        "product": "https://www.renesas.com/en/products/82c55a",
+        "datasheet": "https://www.renesas.com/en/document/dst/82c55a-datasheet"
+      }
+    }
+  ]
+}

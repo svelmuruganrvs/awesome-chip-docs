@@ -1,0 +1,44 @@
+{
+  "vendor": "Western Design Center",
+  "domains": [
+    "westerndesigncenter.com"
+  ],
+  "portal": "https://www.westerndesigncenter.com/wdc/documentation.php",
+  "chips": [
+    {
+      "family": "W65C02S",
+      "category": "classic",
+      "core": "6502",
+      "links": {
+        "product": "https://www.westerndesigncenter.com/wdc/w65c02s-chip.php",
+        "datasheet": "https://www.westerndesigncenter.com/wdc/documentation/w65c02s.pdf"
+      }
+    },
+    {
+      "family": "W65C816S",
+      "category": "classic",
+      "core": "65816",
+      "links": {
+        "product": "https://www.westerndesigncenter.com/wdc/w65c816s-chip.php",
+        "datasheet": "https://www.westerndesigncenter.com/wdc/documentation/w65c816s.pdf"
+      }
+    },
+    {
+      "family": "W65C22",
+      "category": "classic",
+      "core": "Versatile interface adapter",
+      "links": {
+        "product": "https://www.westerndesigncenter.com/wdc/w65c22-chip.php",
+        "datasheet": "https://www.westerndesigncenter.com/wdc/documentation/w65c22.pdf"
+      }
+    },
+    {
+      "family": "W65C51N",
+      "category": "classic",
+      "core": "Serial interface",
+      "links": {
+        "datasheet": "https://www.westerndesigncenter.com/wdc/documentation/w65c51n.pdf"
+      }
+    }
+  ]
+}

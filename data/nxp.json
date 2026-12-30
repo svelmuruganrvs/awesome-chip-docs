@@ -1,0 +1,75 @@
+{
+  "vendor": "NXP",
+  "domains": [
+    "nxp.com"
+  ],
+  "portal": "https://www.nxp.com/design/design-center/documentation:DOCUMENTATION",
+  "chips": [
+    {
+      "family": "EdgeLock SE050",
+      "category": "secure",
+      "core": "Secure element",
+      "links": {
+        "product": "https://www.nxp.com/products/SE050",
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/SE050.pdf",
+        "architecture": "https://www.nxp.com/assets/block-diagram/en/SE050.pdf",
+        "errata": "https://www.nxp.com/docs/en/errata/SE050_Erratasheet.pdf"
+      }
+    },
+    {
+      "family": "i.MX RT1060",
+      "category": "mcu",
+      "core": "Cortex-M7",
+      "links": {
+        "product": "https://www.nxp.com/products/i.MX-RT1060",
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/IMXRT1060XCEC.pdf",
+        "architecture": "https://www.nxp.com/assets/block-diagram/en/i.MX-RT1060.pdf"
+      }
+    },
+    {
+      "family": "Kinetis K64",
+      "category": "mcu",
+      "core": "Cortex-M4",
+      "links": {
+        "product": "https://www.nxp.com/products/K64_120",
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/K64P144M120SF5.pdf",
+        "architecture": "https://www.nxp.com/assets/block-diagram/en/K64_120.pdf"
+      }
+    },
+    {
+      "family": "LPC176x",
+      "category": "mcu",
+      "core": "Cortex-M3",
+      "links": {
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/LPC1769_68_67_66_65_64_63.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/"
+      }
+    },
+    {
+      "family": "MC68000",
+      "category": "classic",
+      "core": "68000",
+      "links": {
+        "manual": "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf",
+        "architecture": "https://www.nxp.com/docs/en/reference-manual/M68000PRM.pdf"
+      }
+    },
+    {
+      "family": "MFRC522",
+      "category": "logic",
+      "core": "NFC/RFID reader",
+      "links": {
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf"
+      }
+    },
+    {
+      "family": "PCF8574",
+      "category": "logic",
+      "core": "I2C I/O expander",
+      "links": {
+        "product": "https://www.nxp.com/products/PCF8574_74A",
+        "datasheet": "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+      }
+    }
+  ]
+}

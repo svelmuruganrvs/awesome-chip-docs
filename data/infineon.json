@@ -1,0 +1,29 @@
+{
+  "vendor": "Infineon",
+  "domains": [
+    "infineon.com"
+  ],
+  "portal": "https://www.infineon.com/design-resources/boards-and-kits",
+  "chips": [
+    {
+      "family": "OPTIGA Trust M",
+      "category": "secure",
+      "core": "Secure element",
+      "links": {
+        "product": "https://www.infineon.com/part/OPTIGA-TRUST-M-SLS32AIA",
+        "datasheet": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-optiga-trust-m-sls32aia-datasheet-en.pdf",
+        "manual": "https://www.infineon.com/assets/row/public/documents/30/51/infineon-optiga-trust-m-configguide-productfamilyoverview-en.pdf"
+      }
+    },
+    {
+      "family": "PSOC 63",
+      "category": "iot",
+      "core": "Cortex-M4 + M0+",
+      "links": {
+        "product": "https://www.infineon.com/part/CY8C6347BZI-BLD53",
+        "datasheet": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-psoc-6-mcu-cy8c63x6-cy8c63x7-datasheet-psoc-63-mcu-with-bluetooth-le-datasheet-en.pdf",
+        "architecture": "https://support.arm.com/documentation/ddi0403/latest/"
+      }
+    }
+  ]
+}

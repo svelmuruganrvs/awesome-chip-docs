@@ -1,0 +1,20 @@
+{
+  "vendor": "WCH",
+  "domains": [
+    "wch-ic.com"
+  ],
+  "portal": "https://www.wch-ic.com/products/CH32V003.html",
+  "chips": [
+    {
+      "family": "CH32V003",
+      "category": "mcu",
+      "core": "RISC-V",
+      "links": {
+        "product": "https://www.wch-ic.com/products/CH32V003.html",
+        "datasheet": "https://www.wch-ic.com/downloads/CH32V003DS0_PDF.html",
+        "manual": "https://www.wch-ic.com/downloads/CH32V003RM_PDF.html",
+        "architecture": "https://docs.riscv.org/reference/isa/index.html"
+      }
+    }
+  ]
+}

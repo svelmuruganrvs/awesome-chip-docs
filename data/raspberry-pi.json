@@ -1,0 +1,31 @@
+{
+  "vendor": "Raspberry Pi",
+  "domains": [
+    "raspberrypi.com"
+  ],
+  "portal": "https://pip.raspberrypi.com/",
+  "chips": [
+    {
+      "family": "RP2040",
+      "category": "mcu",
+      "core": "Cortex-M0+",
+      "links": {
+        "product": "https://www.raspberrypi.com/products/rp2040/",
+        "datasheet": "https://pip.raspberrypi.com/documents/RP-008371-DS",
+        "architecture": "https://support.arm.com/documentation/ddi0419/latest/",
+        "schematic": "https://pip.raspberrypi.com/documents/RP-008307-DS"
+      }
+    },
+    {
+      "family": "RP2350",
+      "category": "mcu",
+      "core": "Cortex-M33 / RISC-V",
+      "links": {
+        "product": "https://www.raspberrypi.com/products/rp2350/",
+        "datasheet": "https://pip.raspberrypi.com/documents/RP-008373-DS",
+        "architecture": "https://support.arm.com/documentation/ddi0553/latest/",
+        "schematic": "https://pip.raspberrypi.com/documents/RP-008306-DS"
+      }
+    }
+  ]
+}
